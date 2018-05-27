@@ -1,1 +1,1 @@
-Créer une application web afin de pouvoir jouer au tournoi des boss inventé par le tieks.
+Créer une application web afin de pouvoir jouer au tournoi des boss inventé par le tieks de manière automatisée.
